@@ -1,7 +1,7 @@
 
 # CADPad
 
-CADPad is a custom 11-key macropad designed to improve my CAD workflow in SolidWorks. I wanted something I could use alongside my SpaceMouse to quickly access common modeling commands without constantly reaching over to my keyboard.
+CADPad is a custom 11-key macropad designed to improve my CAD workflow in SolidWorks. I wanted something I could use alongside my SpaceMouse to quickly access common modeling commands without having to keep reaching over to my keyboard.
 
 ## Features
 
