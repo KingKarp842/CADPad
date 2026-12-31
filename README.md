@@ -22,7 +22,7 @@ I made the top plate transparent in the assembly below to show how the internal 
 
 ## PCB Design
 
-I designed the PCB in KiCad using a 3x4 switch matrix. Unlike my previous macropad, which was direct-wired, using a matrix allowed me to fit more inputs while keeping enough GPIO pins available for the OLED and rotary encoder.
+I designed the PCB in KiCad using a 3x4 switch matrix. Using a matrix allowed me to fit more inputs while keeping enough GPIO pins available for the OLED and rotary encoder.
 
 I also added Rotom artwork to the PCB using exposed copper and silkscreen!
 
