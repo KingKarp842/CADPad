@@ -52,7 +52,7 @@ Pressing the rotary encoder switches between two modes:
 | 1 | 2 | 3 | 4 |
 |---|---|---|---|
 | 5 | 6 | 7 | 8 |
-| 9 | 0 | Enter |
+| 9 | 0 | | Enter |
 
 Turning the encoder counterclockwise undoes an action, and turning it clockwise redoes an action. The OLED displays the current mode.
 
