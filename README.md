@@ -5,11 +5,11 @@ CADPad is a custom 11-key macropad designed to improve my CAD workflow in SolidW
 
 ## Features
 
-- 11 mechanical keys, including a 2u key
+- 11 mechanical keys, including a 2u enter key
 - Rotary encoder for undo and redo
 - SolidWorks and number modes
 - OLED displaying the current mode
-- Custom PCB with Rotom artwork
+- Custom PCB
 - Custom 3D-printed enclosure
 
 ## CAD Design
